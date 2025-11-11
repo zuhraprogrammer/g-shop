@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app {
+  background-color: #fff;
+  color: #222;
+}
+
+/* Yuqori panel */
+.top-bar {
+  background-color: #f1f1f1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 20px;
+  font-size: 14px;
+}
+
+.flag {
+  width: 20px;
+  margin-left: 8px;
+}
+
+.auth {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Header qismi */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 40px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+}
+
+.search input {
+  width: 300px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.search button {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.icons a {
+  margin-left: 15px;
+  font-size: 20px;
+  text-decoration: none;
+  color: #333;
+}
+
+/* Menyu */
+.menu {
+  background-color: #fafafa;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 40px;
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 20px;
+}
+
+.menu li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.menu li:hover {
+  color: #ff4d4d;
+}
+
+/* Banner */
+.banner {
+  padding: 30px 40px;
+}
+
+.banner-content {
+  background-color: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.banner-content div {
+  padding: 40px;
+}
+
+.banner-content h2 {
+  font-size: 40px;
+  color: #ffcc00;
+}
+
+.banner-content p {
+  font-size: 18px;
+  margin: 10px 0 20px;
+}
+
+.banner-content button {
+  background-color: #00c853;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.banner-content img {
+  width: 50%;
+  height: auto;
+  object-fit: cover;
+}
